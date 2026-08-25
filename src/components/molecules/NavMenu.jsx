@@ -6,7 +6,7 @@ const NavMenu = ({ onAction }) => {
   return (
     <div className="flex items-center gap-6">
       <NavLink onClick={() => onAction("login")}>Kategori</NavLink>
-      <NavAvatar onClick={() => onAction("login")} />
+      <NavAvatar onClick={() => onAction("profile")} />
     </div>
   );
 };
